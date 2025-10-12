@@ -22,14 +22,6 @@ const Header = () => {
     navigate("/leave");
   };
 
-  const goToBoard = () => {
-    navigate("/board");
-  };
-
-  const goToMenu = () => {
-    navigate("/menu");
-  };
-
   return (
     <header>
       <nav className="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
@@ -53,16 +45,6 @@ const Header = () => {
               <li className="nav-item">
                 <button className="nav-link active" onClick={goToLeave}>
                   휴가 계획
-                </button>
-              </li>
-              <li className="nav-item">
-                <button className="nav-link active" onClick={goToBoard}>
-                  군 게시판
-                </button>
-              </li>
-              <li className="nav-item">
-                <button className="nav-link active" onClick={goToMenu}>
-                  오늘의 메뉴
                 </button>
               </li>
             </ul>

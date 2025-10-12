@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from "react";
 import { toast } from "react-toastify";
-import api from "../api/AxiosInstance";
+import api from "../../api/AxiosInstance";
 import LeaveModifyModal from "./LeaveModifyModal";
 
 const LeaveManageModal = ({ modalBackground, modalToggle, onUpdate }) => {

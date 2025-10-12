@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import api from "../api/AxiosInstance";
 import "../style/LeaveType.css";
-import LeaveHistoryModal from "../modal/LeaveManageModal";
-import LeaveRegisterModal from "../modal/LeaveRegisterModal";
+import LeaveHistoryModal from "../modal/LeaveCount/LeaveManageModal";
+import LeaveRegisterModal from "../modal/LeaveCount/LeaveRegisterModal";
 import { toast } from "react-toastify";
 
 const LeaveCount = () => {

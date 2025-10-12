@@ -7,24 +7,11 @@ export default function Table({
   setCurrentPage,
   currentPage,
   size,
-  setSize,
 }) {
   const headerKey = headers.map((header) => header.value);
 
   return (
     <>
-      <div className="w-100 d-flex justify-content-start mb-3">
-        <select
-          onChange={(e) => setSize(e.target.value)}
-          className="form-select w-auto"
-        >
-          <option value="5">5</option>
-          <option value="10">10</option>
-          <option value="15">15</option>
-          <option value="20">20</option>
-        </select>
-      </div>
-
       <table className="table table-hover">
         <thead>
           <tr>

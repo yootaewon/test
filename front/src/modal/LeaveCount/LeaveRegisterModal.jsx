@@ -1,6 +1,6 @@
 import { useState } from "react";
-import api from "../api/AxiosInstance";
 import { toast } from "react-toastify";
+import api from "../../api/AxiosInstance";
 
 const LeaveRegisterModal = ({ modalBackground, modalToggle, onUpdate }) => {
   const [form, setForm] = useState({
